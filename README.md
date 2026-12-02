@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá, eu sou o Geovani Henrique 👋
 
-<!--
-**Geovani-Henrique/Geovani-Henrique** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de dados em formação | Rio de Janeiro - RJ
 
-Here are some ideas to get you started:
+Estou construindo minha base em análise de dados com projetos práticos, do Excel ao SQL, com foco em transformar dados em decisões.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Ferramentas
+- Excel | SQL (MySQL) | Power BI
+
+### 📊 Projetos
+- **[Projeto 1 - Análise de Vendas Olist](https://github.com/Geovani-Henrique/projeto1-olist-vendas)** - Análise descritiva de vendas com Excel e SQL
+
+### 📫 Contato
+- LinkedIn: [https://www.linkedin.com/in/geovanihenrique/]
