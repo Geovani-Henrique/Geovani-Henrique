@@ -12,7 +12,7 @@ Estou construindo minha base em análise de dados com projetos práticos, do Exc
 
 ## 💻 Experiência anterior
 Antes da área de dados, fiz formação em desenvolvimento web full stack
-(JavaScript, APIs, React e back-end com banco de dados) — projetos arquivados aqui no perfil.
+(front-end e back-end com banco de dados) — projetos arquivados aqui no perfil.
 
 
 ### 📫 Contato
