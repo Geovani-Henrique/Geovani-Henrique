@@ -15,4 +15,4 @@ Antes da área de dados, fiz formação em desenvolvimento web full stack
 (JavaScript, APIs, React, SQL e back-end) — projetos arquivados aqui no perfil.
 
 ### 📫 Contato
-- LinkedIn: [https://www.linkedin.com/in/geovanihenrique/]
+- LinkedIn: [linkedin.com/in/geovanihenrique](https://www.linkedin.com/in/geovanihenrique/)
