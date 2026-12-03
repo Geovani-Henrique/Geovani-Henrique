@@ -10,5 +10,9 @@ Estou construindo minha base em análise de dados com projetos práticos, do Exc
 ### 📊 Projetos
 - **[Projeto 1 - Análise de Vendas Olist](https://github.com/Geovani-Henrique/projeto1-olist-vendas)** - Análise descritiva de vendas com Excel e SQL
 
+## 💻 Experiência anterior
+Antes da área de dados, fiz formação em desenvolvimento web full stack
+(JavaScript, APIs, React, SQL e back-end) — projetos arquivados aqui no perfil.
+
 ### 📫 Contato
 - LinkedIn: [https://www.linkedin.com/in/geovanihenrique/]
